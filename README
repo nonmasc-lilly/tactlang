@@ -1,0 +1,15 @@
+        TACTLANG
+
+A simple programming language for developing some shitty little tactics game, hopefully gets finished at somepoint :/.
+
+
+EXAMPLE 1
+
+        :main
+                print "Hello world!\n"
+                exit 0
+
+EXAMPLE 2
+
+        :main
+                exit 10 + 12 + 14
